@@ -223,7 +223,7 @@ flowchart TB
     end
 
     subgraph Push["Push Delivery"]
-        FCM["Firebase Cloud Messaging (FCM v1)"]
+        FCM["Firebase  Cloud Messaging (FCM v1)"]
         LN["flutter_local_notifications"]
     end
 

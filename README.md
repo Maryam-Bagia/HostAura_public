@@ -468,6 +468,6 @@ HostAura/
 ### **HostAura**
 *Managing more, Stressing less.*
 
-**Built with purpose by students of Government Polytechnic for Girls, Surat**
+**Built with purpose by students of Government Polytechnic for Girls, Surat · Powered by Flutter & Supabase**
 
 </div>

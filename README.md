@@ -438,7 +438,7 @@ HostAura/
 | **1** | **Aarzu ** | Government Polytechnic for Girls, Surat |
 | **2** | **Maryam Bagia** | Government Polytechnic for Girls, Surat |
 | **3** | **Mubasshira ** | Government Polytechnic for Girls, Surat |
-| **4** | **Mariya ** | Government Polytechnic for Girls, Surat |
+| **4** | **Mariya Bhuriyaseth** | Government Polytechnic for Girls, Surat |
 | **5** | **Foram ** | Government Polytechnic for Girls, Surat |
 
 </div>
